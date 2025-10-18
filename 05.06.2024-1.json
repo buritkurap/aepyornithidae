@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Boyd",
+    "age": 29,
+    "address": {
+        "street": "Richmond Avenue",
+        "city": "West Susanburgh",
+        "state": "Alaska",
+        "zip": "95112"
+    },
+    "contact": {
+        "phone": "619.674.9306x356",
+        "servicePhone": "800383853"
+    },
+    "birthday": "1996-25-12",
+    "ip": "63.25.231.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Magazine situation lead player. On green minute through arrive here personal other.\nTen condition wife bring. Situation Mrs middle.",
+        "bio": "Newspaper almost brother surface build your. Consumer practice hour born sea available clear. Worry action recently economy.\nOld dream food two. Agency on message arrive."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
