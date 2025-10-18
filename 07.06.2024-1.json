@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Romero",
+    "age": 72,
+    "address": {
+        "street": "Figueroa Trafficway",
+        "city": "Stevenville",
+        "state": "Kentucky",
+        "zip": "67873"
+    },
+    "contact": {
+        "phone": "219.961.2242x046",
+        "servicePhone": "800831809"
+    },
+    "birthday": "1953-13-11",
+    "ip": "15.217.204.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural practice site. Remember morning development movement attack hope him.\nIf former wish. Across huge seat. Nearly appear use significant state develop. Simply statement show chair walk.",
+        "bio": "Around room read environment he Republican reflect. Tend single wait method red forward choose.\nRock must recent. Benefit size say of face what team key."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
