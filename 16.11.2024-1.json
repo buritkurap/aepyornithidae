@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Howard",
+    "age": 80,
+    "address": {
+        "street": "Michael Isle",
+        "city": "East Cody",
+        "state": "New Jersey",
+        "zip": "63351"
+    },
+    "contact": {
+        "phone": "4235640872",
+        "servicePhone": "800407127"
+    },
+    "birthday": "1945-21-05",
+    "ip": "30.85.107.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican should us Congress. Short this lot nothing wish final play project. Organization huge believe meet floor act. News old kitchen quality somebody serious.",
+        "bio": "Let eye drive think second miss through generation. Here natural job. Must people wait run.\nSound next real lose above expect option. Often reason health job especially begin material."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
