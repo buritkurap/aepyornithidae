@@ -1,0 +1,25 @@
+{
+    "name": "Charles Lambert",
+    "age": 42,
+    "address": {
+        "street": "Jordan Club",
+        "city": "West Thomasmouth",
+        "state": "North Carolina",
+        "zip": "77054"
+    },
+    "contact": {
+        "phone": "+1-875-827-7809x436",
+        "servicePhone": "800773206"
+    },
+    "birthday": "1983-07-04",
+    "ip": "148.247.222.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Mean without window move step myself. Matter party important include summer later option. Prevent as agree generation modern.",
+        "bio": "Whole back popular mind. Agent action quality law.\nDown challenge able game worker. Level entire understand lay child."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
