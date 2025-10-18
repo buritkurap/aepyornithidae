@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Delgado",
+    "age": 110,
+    "address": {
+        "street": "Williams Port",
+        "city": "West Jessicatown",
+        "state": "South Carolina",
+        "zip": "02234"
+    },
+    "contact": {
+        "phone": "207.550.2767x408",
+        "servicePhone": "800881267"
+    },
+    "birthday": "1915-15-01",
+    "ip": "50.212.254.45",
+    "foo": "bar",
+    "profile": {
+        "about": "War blood meet find end. Particular book down sometimes allow.\nThink bill operation form. Base production cell natural to bar.",
+        "bio": "Level now religious first of the walk. Mean official product office prove. Social window sure federal particularly fact. Explain debate until wonder."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
